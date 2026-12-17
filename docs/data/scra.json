@@ -2,12 +2,12 @@
  "program": "SCRA",
  "account_type": "paper",
  "inception": "2026-07-07",
- "as_of": "2026-12-15",
- "trading_days": 108,
- "total_return_pct": -8.51,
- "max_drawdown_pct": -15.46,
+ "as_of": "2026-12-16",
+ "trading_days": 109,
+ "total_return_pct": -9.43,
+ "max_drawdown_pct": -16.38,
  "benchmark": "SPY (dividend-adjusted)",
- "bench_total_return_pct": -7.68,
+ "bench_total_return_pct": -6.66,
  "bench_max_drawdown_pct": -11.62,
  "series": {
   "dates": [
@@ -118,7 +118,8 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "program": [
    0.0,
@@ -228,7 +229,8 @@
    -7.03,
    -6.74,
    -8.49,
-   -8.51
+   -8.51,
+   -9.43
   ],
   "benchmark": [
    0.0,
@@ -338,8 +340,9 @@
    -2.83,
    -5.68,
    -5.44,
-   -7.68
+   -7.68,
+   -6.66
   ]
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
