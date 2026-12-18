@@ -2,12 +2,12 @@
  "program": "SCGA",
  "account_type": "paper",
  "inception": "2026-07-07",
- "as_of": "2026-12-17",
- "trading_days": 110,
- "total_return_pct": -9.27,
+ "as_of": "2026-12-18",
+ "trading_days": 111,
+ "total_return_pct": -7.88,
  "max_drawdown_pct": -13.85,
  "benchmark": "SPY (dividend-adjusted)",
- "bench_total_return_pct": -7.68,
+ "bench_total_return_pct": -6.66,
  "bench_max_drawdown_pct": -11.62,
  "series": {
   "dates": [
@@ -120,7 +120,8 @@
    "2026-12-11",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "program": [
    0.0,
@@ -232,7 +233,8 @@
    -7.25,
    -8.36,
    -8.13,
-   -9.27
+   -9.27,
+   -7.88
   ],
   "benchmark": [
    0.0,
@@ -343,9 +345,10 @@
    -5.68,
    -5.44,
    -7.68,
-   -7.68,
-   -7.68
+   -6.66,
+   -6.66,
+   -6.66
   ]
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
