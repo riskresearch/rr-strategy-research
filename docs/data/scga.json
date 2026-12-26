@@ -7,7 +7,7 @@
  "total_return_pct": -6.77,
  "max_drawdown_pct": -13.85,
  "benchmark": "SPY (dividend-adjusted)",
- "bench_total_return_pct": -1.21,
+ "bench_total_return_pct": -0.43,
  "bench_max_drawdown_pct": -11.62,
  "series": {
   "dates": [
@@ -361,9 +361,9 @@
    -1.61,
    -1.98,
    -1.21,
-   -1.21,
-   -1.21
+   -0.43,
+   -0.43
   ]
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
